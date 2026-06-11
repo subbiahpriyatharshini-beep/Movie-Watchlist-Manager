@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Watchlist Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎬 Movie Watchlist Manager</h1>
+
+    <div class="search-box">
+        <input type="text" id="movieInput" placeholder="Search Movie...">
+        <button
+        onclick="searchMovie()">Search</button>
+    </div>
+
+    <div id="results"></div>
+    <h3>Total Movies: <span id="count">0</span></h3>
+    <button onclick="clearWatchlist()">Clear Watchlist</button>
+    <h2>My Watchlist</h2>
+<ul id="watchlist"></ul>
+<input
+    type="text"
+    id="searchWatchlist"
+    placeholder="Search Watchlist"
+    onkeyup="filterWatchlist()">
+
+</div>
+<footer>
+    <p>Movie Watchlist Manager © 2026</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
